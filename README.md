@@ -1,11 +1,14 @@
 <div align="center">
 
+<img src="banner.png" alt="Gabrielly Venâncio · Backend & Cibersegurança" width="100%">
+
 # Gabrielly Venâncio
 ### Estudante de Engenharia de Software · Desenvolvedora em formação
 *Transformando ideias em projetos e conhecimento em código.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gabyvncx)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gabyvncx.github.io-c9ccd1?style=for-the-badge&logo=githubpages&logoColor=0a0a0b&labelColor=f5f5f6)](https://gabyvncx.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-151517?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
+[![E-mail](https://img.shields.io/badge/E--mail-2a2a2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielly.v.dias1110@gmail.com)
 
 </div>
 
@@ -39,20 +42,23 @@ Tenho interesse principalmente em:
 
 ## 03. Tecnologias
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-151517?style=for-the-badge&logo=python&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-151517?style=for-the-badge&logo=linux&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-151517?style=for-the-badge&logo=kalilinux&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-151517?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-151517?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-151517?style=for-the-badge&logo=github&logoColor=white)
+![PyCharm](https://img.shields.io/badge/PyCharm-151517?style=for-the-badge&logo=pycharm&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-151517?style=for-the-badge&logo=javascript&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-151517?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-151517?style=for-the-badge&logo=css3&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-151517?style=for-the-badge&logo=vercel&logoColor=white)
 
 ---
 
 ## 04. Projetos
 
-Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica documentado em seu próprio repositório.
+Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica documentado em seu próprio repositório, e os principais têm um case completo (problema, o que eu fiz e resultado) no meu [portfólio](https://gabyvncx.github.io/portfolio/#projetos).
 
 ### ✅ Concluídos
 | Projeto | O que faz | Conceitos |
@@ -143,6 +149,7 @@ UNINTER · 2026 — presente
 
 ## 07. Contato
 
+🌐 [Portfólio](https://gabyvncx.github.io/portfolio/)
 📧 [gabrielly.v.dias1110@gmail.com](mailto:gabrielly.v.dias1110@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
 📸 [Instagram do Stack Studio](https://instagram.com/stackstudio.br)
