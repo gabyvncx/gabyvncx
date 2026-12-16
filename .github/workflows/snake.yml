@@ -1,4 +1,4 @@
-name: Gerar cobrinha de contribuições
+name: Gerar animações do perfil
 
 on:
   schedule:
@@ -15,12 +15,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
+
+      - name: Gerar gráfico de atividade (últimos 30 dias)
+        run: python3 .github/scripts/grafico_atividade.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USUARIO: ${{ github.repository_owner }}
+          SAIDA: dist/activity.svg
+
       - name: Gerar SVG da cobrinha
         uses: Platane/snk@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e6e6e6&color_dots=#161b22,#2b2b2b,#555555,#8a8a8a,#c0c0c0
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#e6e7ea&color_dots=#161b22,#2b2b2b,#555555,#8a8a8a,#c0c0c0
 
       - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v4

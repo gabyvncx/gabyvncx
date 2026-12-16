@@ -114,7 +114,7 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabyvncx&bg_color=0a0a0b&color=c9ccd1&line=8a8d93&point=f5f5f6&area=true&area_color=2a2a2e&hide_border=true" alt="Gráfico de contribuições">
+<img width="100%" src="https://raw.githubusercontent.com/gabyvncx/gabyvncx/output/activity.svg" alt="Gráfico de contribuições">
 
 <img src="https://raw.githubusercontent.com/gabyvncx/gabyvncx/output/github-snake-dark.svg" alt="Cobrinha comendo as contribuições">
 
