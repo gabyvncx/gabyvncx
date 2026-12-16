@@ -6,7 +6,6 @@
 ### Estudante de Engenharia de Software · Desenvolvedora em formação
 *Transformando ideias em projetos e conhecimento em código.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=C9CCD1&center=true&vCenter=true&width=560&lines=gaby%40vncx%3A~%24+whoami;Backend+%26+Ciberseguran%C3%A7a;Pentest+%C2%B7+Detec%C3%A7%C3%A3o+%C2%B7+AppSec;%5Bi%5D+aberta+a+est%C3%A1gio" alt="Digitando: Backend & Cibersegurança">
 
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gabyvncx.github.io-c9ccd1?style=for-the-badge&logo=githubpages&logoColor=0a0a0b&labelColor=f5f5f6)](https://gabyvncx.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-151517?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
@@ -18,13 +17,9 @@
 
 <img src="assets/header-01.svg" alt="01. Sobre mim" width="100%">
 
-Sou Gabrielly, estudante de Engenharia de Software e estou construindo minha trajetória na área de tecnologia.
+Estudante de Engenharia de Software focada em **segurança de aplicações**. Construo ferramentas em Python para detectar e explorar vulnerabilidades em ambiente controlado, e documento cada projeto do problema ao resultado.
 
-Atualmente, estou desenvolvendo minha base em programação, aprendendo através de projetos práticos e explorando diferentes áreas do desenvolvimento de software.
-
-Tenho interesse principalmente em:
-
-**Backend · Cybersecurity · Automação · Inteligência Artificial**
+🎯 **Buscando estágio em Backend ou Cibersegurança.**
 
 <br>
 
@@ -50,7 +45,6 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 | [GuardAI](https://github.com/gabyvncx/dio-agent-guardai) | Agente de cibersegurança (AppSec) que analisa código, classifica (OWASP / CWE) e corrige vulnerabilidades | Hermes Agent, Markdown, SQLite, SQL Injection |
 | [Laboratório de Força Bruta](https://github.com/gabyvncx/forca-bruta-medusa-kali) | Ataque de força bruta ao SMB em ambiente isolado, com mitigações | Kali Linux, Medusa, nmap, VirtualBox |
 | [Analisador de Logs](https://github.com/gabyvncx/analisador-de-logs) | Detecta possíveis ataques de força bruta em logs de login | Regex, janela de tempo, testes automatizados |
-| [Calculadora em Python](https://github.com/gabyvncx/calculadora-python) | Calculadora no terminal | Lógica, condicionais, loops, tratamento de erros |
 
 ### 🔜 Próximos
 - Verificador de Força de Senha (strings e regex)
@@ -120,9 +114,6 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=gabyvncx&show_icons=true&hide_border=true&bg_color=0a0a0b&title_color=f5f5f6&icon_color=c9ccd1&text_color=9a9ca3&ring_color=c9ccd1" alt="Estatísticas do GitHub">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabyvncx&layout=compact&hide_border=true&bg_color=0a0a0b&title_color=f5f5f6&text_color=9a9ca3" alt="Linguagens mais usadas">
-
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabyvncx&bg_color=0a0a0b&color=c9ccd1&line=8a8d93&point=f5f5f6&area=true&area_color=2a2a2e&hide_border=true" alt="Gráfico de contribuições">
 
 <img src="https://raw.githubusercontent.com/gabyvncx/gabyvncx/output/github-snake-dark.svg" alt="Cobrinha comendo as contribuições">
@@ -139,19 +130,9 @@ Meu estúdio freelance de sites, landing pages e cardápios digitais com pedido 
 
 <br>
 
-<img src="assets/header-07.svg" alt="07. Formação" width="100%">
+<img src="assets/header-07.svg" alt="07. Contato" width="100%">
 
-**Engenharia de Software**
-UNINTER · 2026 — presente
-
-<br>
-
-<img src="assets/header-08.svg" alt="08. Contato" width="100%">
-
-🌐 [Portfólio](https://gabyvncx.github.io/portfolio/)
-📧 [gabrielly.v.dias1110@gmail.com](mailto:gabrielly.v.dias1110@gmail.com)
-🔗 [LinkedIn](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
-📸 [Instagram do Stack Studio](https://instagram.com/stackstudio.br)
+Aberta a oportunidades de **estágio** e a trocar ideia sobre segurança e backend. O jeito mais rápido de falar comigo é pelo [LinkedIn](https://www.linkedin.com/in/gabrielly-venâncio-078b01356) ou pelo [e-mail](mailto:gabrielly.v.dias1110@gmail.com).
 
 <br>
 
