@@ -14,9 +14,9 @@
 
 </div>
 
----
+<br>
 
-## 01. Sobre mim
+<img src="assets/header-01.svg" alt="01. Sobre mim" width="100%">
 
 Sou Gabrielly, estudante de Engenharia de Software e estou construindo minha trajetória na área de tecnologia.
 
@@ -26,39 +26,21 @@ Tenho interesse principalmente em:
 
 **Backend · Cybersecurity · Automação · Inteligência Artificial**
 
----
+<br>
 
-## 02. Atualmente
+<img src="assets/header-02.svg" alt="02. Atualmente" width="100%">
 
-| | |
-|---|---|
-| **Formação** | Engenharia de Software |
-| **Instituição** | UNINTER |
-| **Início** | 2026 |
-| **Linguagens** | Python · JavaScript · Java · C · C++ · SQL |
-| **Foco atual** | Cibersegurança (Bootcamp Santander, DIO) |
-| **IDE** | PyCharm |
-| **Versionamento** | Git & GitHub |
+<img src="assets/atual.svg" alt="Formação: Engenharia de Software (UNINTER, desde 2026) · Linguagens: Python, JavaScript, Java, C, C++, SQL · Foco: Cibersegurança (Bootcamp Santander/DIO) · IDE: PyCharm · Git & GitHub" width="100%">
 
----
+<br>
 
-## 03. Tecnologias
+<img src="assets/header-03.svg" alt="03. Tecnologias" width="100%">
 
-![Python](https://img.shields.io/badge/Python-151517?style=for-the-badge&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-151517?style=for-the-badge&logo=linux&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-151517?style=for-the-badge&logo=kalilinux&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-151517?style=for-the-badge&logo=sqlite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-151517?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-151517?style=for-the-badge&logo=github&logoColor=white)
-![PyCharm](https://img.shields.io/badge/PyCharm-151517?style=for-the-badge&logo=pycharm&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-151517?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML5-151517?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-151517?style=for-the-badge&logo=css3&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-151517?style=for-the-badge&logo=vercel&logoColor=white)
+<img src="assets/stack.svg" alt="Tecnologias: Python, JavaScript, Java, C, C++, SQL, Linux, Kali Linux, Medusa, nmap, Git, GitHub, PyCharm, SQLite, Vercel, HTML5, CSS3" width="100%">
 
----
+<br>
 
-## 04. Projetos
+<img src="assets/header-04.svg" alt="04. Projetos" width="100%">
 
 Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica documentado em seu próprio repositório, e os principais têm um case completo (problema, o que eu fiz e resultado) no meu [portfólio](https://gabyvncx.github.io/portfolio/#projetos).
 
@@ -132,9 +114,9 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 
 → [Explorar meus repositórios](https://github.com/gabyvncx?tab=repositories)
 
----
+<br>
 
-## 05. Atividade
+<img src="assets/header-05.svg" alt="05. Atividade" width="100%">
 
 <div align="center">
 
@@ -147,36 +129,34 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 
 </div>
 
----
+<br>
 
-## 06. Stack Studio
+<img src="assets/header-06.svg" alt="06. Stack Studio" width="100%">
 
 Meu estúdio freelance de sites, landing pages e cardápios digitais com pedido pelo WhatsApp.
 
 🌐 [Ver vitrine](https://stack-studio-flame.vercel.app) · 📸 [@stackstudio.br](https://instagram.com/stackstudio.br)
 
----
+<br>
 
-## 07. Formação
+<img src="assets/header-07.svg" alt="07. Formação" width="100%">
 
 **Engenharia de Software**
 UNINTER · 2026 — presente
 
----
+<br>
 
-## 08. Contato
+<img src="assets/header-08.svg" alt="08. Contato" width="100%">
 
 🌐 [Portfólio](https://gabyvncx.github.io/portfolio/)
 📧 [gabrielly.v.dias1110@gmail.com](mailto:gabrielly.v.dias1110@gmail.com)
 🔗 [LinkedIn](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
 📸 [Instagram do Stack Studio](https://instagram.com/stackstudio.br)
 
----
+<br>
 
 <div align="center">
 
-*Aprender · Construir · Evoluir*
-
-**Gabrielly Venâncio · 2026**
+<img src="assets/footer.svg" alt="Aprender · Construir · Evoluir — Gabrielly Venâncio · 2026" width="100%">
 
 </div>
