@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.png" alt="Gabrielly Venâncio · Backend & Cibersegurança" width="100%">
+<img src="banner.svg" alt="Gabrielly Venâncio · Backend & Cibersegurança" width="100%">
 
 # Gabrielly Venâncio
 ### Estudante de Engenharia de Software · Desenvolvedora em formação
