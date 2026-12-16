@@ -6,6 +6,8 @@
 ### Estudante de Engenharia de Software · Desenvolvedora em formação
 *Transformando ideias em projetos e conhecimento em código.*
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=C9CCD1&center=true&vCenter=true&width=560&lines=gaby%40vncx%3A~%24+whoami;Backend+%26+Ciberseguran%C3%A7a;Pentest+%C2%B7+Detec%C3%A7%C3%A3o+%C2%B7+AppSec;%5Bi%5D+aberta+a+est%C3%A1gio" alt="Digitando: Backend & Cibersegurança">
+
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-gabyvncx.github.io-c9ccd1?style=for-the-badge&logo=githubpages&logoColor=0a0a0b&labelColor=f5f5f6)](https://gabyvncx.github.io/portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-151517?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabrielly-venâncio-078b01356)
 [![E-mail](https://img.shields.io/badge/E--mail-2a2a2e?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielly.v.dias1110@gmail.com)
@@ -124,7 +126,7 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 |---|---|---|---|
 | 25 | JARVIS | IA, voz, integração de APIs | ⏳ Projeto especial |
 
-**Legenda:** 🟢 Fundamentos · 🟡 Intermediário · 🟠 Avançado · 🔴 Especialista
+**Legenda:** 🟢 Fundamentos · 🟡 Redes & Segurança Básica · 🟠 Backend Real · 🔴 Especialista · 🎯 Projeto-Paixão
 
 </details>
 
@@ -132,7 +134,22 @@ Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica doc
 
 ---
 
-## 05. Stack Studio
+## 05. Atividade
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=gabyvncx&show_icons=true&hide_border=true&bg_color=0a0a0b&title_color=f5f5f6&icon_color=c9ccd1&text_color=9a9ca3&ring_color=c9ccd1" alt="Estatísticas do GitHub">
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabyvncx&layout=compact&hide_border=true&bg_color=0a0a0b&title_color=f5f5f6&text_color=9a9ca3" alt="Linguagens mais usadas">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gabyvncx&bg_color=0a0a0b&color=c9ccd1&line=8a8d93&point=f5f5f6&area=true&area_color=2a2a2e&hide_border=true" alt="Gráfico de contribuições">
+
+<img src="https://raw.githubusercontent.com/gabyvncx/gabyvncx/output/github-snake-dark.svg" alt="Cobrinha comendo as contribuições">
+
+</div>
+
+---
+
+## 06. Stack Studio
 
 Meu estúdio freelance de sites, landing pages e cardápios digitais com pedido pelo WhatsApp.
 
@@ -140,14 +157,14 @@ Meu estúdio freelance de sites, landing pages e cardápios digitais com pedido 
 
 ---
 
-## 06. Formação
+## 07. Formação
 
 **Engenharia de Software**
 UNINTER · 2026 — presente
 
 ---
 
-## 07. Contato
+## 08. Contato
 
 🌐 [Portfólio](https://gabyvncx.github.io/portfolio/)
 📧 [gabrielly.v.dias1110@gmail.com](mailto:gabrielly.v.dias1110@gmail.com)
