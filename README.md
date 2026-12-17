@@ -37,7 +37,7 @@ Estudante de Engenharia de Software focada em **segurança de aplicações**. Co
 
 <img src="assets/header-04.svg" alt="04. Projetos" width="100%">
 
-Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica documentado em seu próprio repositório, e os principais têm um case completo (problema, o que eu fiz e resultado) no meu [portfólio](https://gabyvncx.github.io/portfolio/#projetos).
+Projetos de estudo com foco em **Backend** e **Cybersecurity**. Cada um fica documentado em seu próprio repositório, e os principais têm um case completo (problema, o que eu fiz e resultado) no meu [portfólio](https://gabyvncx.github.io/portfolio/#trabalhos).
 
 ### ✅ Concluídos
 | Projeto | O que faz | Conceitos |
